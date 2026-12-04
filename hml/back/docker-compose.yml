@@ -19,7 +19,7 @@ services:
       - quotefy-net
 
   app:
-    image: ghcr.io/rvoltz/quotefy:5ee804143a924bc036f95e636d0b15c7acc4c81f
+    image: ghcr.io/rvoltz/quotefy:ae0de0d43f635714df7eccbfe569e957a860e62a
     env_file: [app.env]
     depends_on:
       - db # Depende do serviço de DB
