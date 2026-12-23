@@ -1,6 +1,6 @@
 services:
   frontend:
-    image: ghcr.io/rvoltz/quotefy-front-app:81269419661e951fad862bf657fb0a2f338814ed
+    image: ghcr.io/rvoltz/quotefy-front-app:801bcb1dff06441cb351ee79f25136c0709d5e9d
     env_file: [front.env]
     deploy:
       restart_policy:
