@@ -60,7 +60,7 @@ services:
       - quotefy-net
 
   whatsapp-api:
-    image: ghcr.io/rvoltz/quotefy-whatsapp-api:320d8847935fee34c05550c7b16cd6b5598cbc9b
+    image: ghcr.io/rvoltz/quotefy-whatsapp-api:ff40f42a81d9ab89284b85241b6cb3d3a42f0169
     env_file: [whatsapp.env]
     deploy:
       restart_policy:
