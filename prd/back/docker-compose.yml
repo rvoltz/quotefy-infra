@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/rvoltz/quotefy:ae7fd365d5d521f18077335668b557dfcbb3fad6
+    image: ghcr.io/rvoltz/quotefy:01f593a55d7c272c7f80e3d916dbe4adc935f50c
     env_file: [app.env]
     depends_on: []
     deploy:
